@@ -2,3 +2,5 @@
 ■ 氏名: LI 
 ■ 趣味: 読書、テレビゲーム
 ■ 言いたいこと：今日初めてGit を触りました
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEBVVygxvAebzifIFA/Ncd399XEcmY4v/a3+Pbbrr9gW s25h135@osaka-sandai.ac.jp
